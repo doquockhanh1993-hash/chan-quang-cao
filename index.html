@@ -1,0 +1,40 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chặn Quảng Cáo cho Chrome, Edge, Cốc Cốc</title><meta name="description" content="Tiện ích miễn phí chặn quảng cáo và cửa sổ tự bật trên máy tính Windows. Tự cập nhật."><meta property="og:title" content="Chặn Quảng Cáo"><meta property="og:description" content="Tiện ích miễn phí chặn quảng cáo và cửa sổ tự bật trên máy tính Windows."><link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c2330;--mut:#566073;--line:#dfe4ec;--card:#f4f6fa;--red:#c62828;--mock:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#141a24;--fg:#eef1f6;--mut:#a9b3c4;--line:#323b4b;--card:#1e2633;--mock:#2a3342}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:48px 20px 64px}h1{font-size:clamp(30px,6vw,44px);line-height:1.15;margin:16px 0 12px;text-wrap:balance}h2{font-size:24px;margin:56px 0 16px}h3{font-size:18px;margin:0 0 4px}p{margin:0 0 12px}.mut{color:var(--mut)}small{font-size:14px;color:var(--mut)}
+.tai{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:14px 30px;border-radius:12px;margin:12px 0 8px}.tai:hover{background:#a91f1f}:focus-visible{outline:3px solid #1e88e5;outline-offset:3px}
+#dt{border-left:4px solid var(--red);background:var(--card);padding:12px 16px;margin:16px 0}
+.chon{display:flex;gap:8px;margin-bottom:16px}.chon button{font:inherit;font-weight:600;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}.chon button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+ol{list-style:none;counter-reset:b;margin:0;padding:0}li.b{counter-increment:b;display:grid;grid-template-columns:40px 1fr;gap:12px;padding:20px 0;border-top:1px solid var(--line)}li.b::before{content:counter(b);font-size:28px;line-height:1;font-weight:700;color:var(--red)}
+.hinh{background:var(--card);border-radius:12px;padding:16px;margin-top:12px;font-size:14px;overflow:hidden}.o{background:var(--mock);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.hang{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.bat{display:inline-flex;align-items:center;gap:10px;font-weight:600}.bat i{width:42px;height:24px;border-radius:12px;background:#1a73e8;position:relative}.bat i::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff}
+.nut{display:inline-block;border:2px solid var(--red);border-radius:18px;padding:5px 14px;font-weight:600}.do{background:var(--red);color:#fff}kbd{font:600 14px "Segoe UI",sans-serif;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 7px;background:var(--mock)}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0}a{color:inherit}
+</style></head><body><main>
+<img src="icon.png" width="64" height="64" alt=""><h1>Lướt web đỡ phiền vì quảng cáo</h1>
+<p class="mut">Chặn quảng cáo, cửa sổ tự bật và mã theo dõi trên Chrome, Edge, Cốc Cốc. Miễn phí, tự cập nhật.</p>
+<p id="dt" hidden>Tiện ích này chỉ chạy trên máy tính Windows. Hãy mở trang này trên máy tính để tải.</p>
+<a class="tai" href="https://github.com/doquockhanh1993-hash/bo-ung-dung/releases/download/chan-quang-cao/ChanQuangCao-Setup.exe">Tải về máy</a><br><small>Windows 10 và 11, 3,7 MB</small>
+<h2>Cách cài, làm một lần</h2>
+<div class="chon" role="group" aria-label="Trình duyệt đang dùng"><button data-t="chrome">Chrome</button><button data-t="edge">Edge</button><button data-t="coccoc">Cốc Cốc</button></div>
+<ol>
+<li class="b"><div><h3>Mở file vừa tải và bấm Cài đặt</h3><p class="mut">Windows có thể hiện bảng xanh vì bộ cài chưa mua chứng nhận. Bấm <b>Thông tin thêm</b>, rồi <b>Vẫn chạy</b>.</p></div></li>
+<li class="b"><div><h3>Mở trang tiện ích</h3><p class="mut">Cài xong sẽ hiện cửa sổ hướng dẫn. Bấm <b>Mở <span class="ten"></span></b>, rồi vào thanh địa chỉ nhấn <kbd>Ctrl</kbd> + <kbd>V</kbd> và <kbd>Enter</kbd>.</p><div class="hinh" aria-hidden="true"><div class="o dc"></div></div></div></li>
+<li class="b"><div><h3>Bật Chế độ dành cho nhà phát triển</h3><p class="mut"><span class="cho"></span> Cứ để bật, tắt đi thì tiện ích cũng bị tắt.</p><div class="hinh hang" aria-hidden="true"><b>Tiện ích</b><span class="bat">Chế độ dành cho nhà phát triển <i></i></span></div></div></li>
+<li class="b"><div><h3>Chọn thư mục tiện ích</h3><p class="mut">Ở cửa sổ hướng dẫn bấm <b>Chép đường dẫn thư mục</b>. Về trình duyệt bấm <b>Tải tiện ích đã giải nén</b>, dán vào ô <b>Thư mục</b>, rồi bấm <b>Chọn thư mục</b>.</p><div class="hinh hang" aria-hidden="true"><span class="nut">Tải tiện ích đã giải nén</span><span class="o">Thư mục: …\ChanQuangCao\tien-ich</span><span class="nut do">Chọn thư mục</span></div></div></li>
+</ol>
+<h2>Hỏi nhanh</h2>
+<details><summary>Trang web bị lỗi sau khi cài?</summary><p>Bấm biểu tượng tiện ích, tắt <b>Chặn trên trang này</b>. Các trang khác vẫn được chặn.</p></details>
+<details><summary>Vẫn còn quảng cáo?</summary><p>Bấm biểu tượng tiện ích, bật <b>Khóa mạnh trang này</b>, hoặc bấm <b>Tự chọn thứ để ẩn</b> rồi bấm vào quảng cáo.</p></details>
+<details><summary>Cập nhật thế nào?</summary><p>Máy tự kiểm tra bản mới mỗi 4 giờ, không phải tải lại.</p></details>
+<details><summary>Có lấy thông tin của tôi không?</summary><p>Không. Tiện ích không gửi lịch sử web đi đâu. Trình cập nhật chỉ tải file từ GitHub.</p></details>
+<details><summary>Gỡ ra thế nào?</summary><p>Gỡ <b>Chặn Quảng Cáo</b> trong Cài đặt, mục Ứng dụng. Sau đó bấm <b>Xóa</b> ở trang tiện ích của trình duyệt.</p></details>
+<p style="margin-top:40px"><small>Danh sách chặn từ EasyList, EasyPrivacy, ABPVN, AdGuard, hostsVN và malware-filter. Giấy phép nằm trong file GIAY-PHEP.txt đi kèm.</small></p>
+</main><script>
+const T={chrome:['Chrome','chrome://extensions','Công tắc ở góc trên bên phải.'],edge:['Edge','edge://extensions','Công tắc ở cột bên trái, không thấy thì bấm nút ☰.'],coccoc:['Cốc Cốc','coccoc://extensions','Công tắc ở góc trên bên phải.']},put=(c,t)=>document.querySelectorAll(c).forEach(e=>e.textContent=t);
+const go=k=>{put('.ten',T[k][0]);put('.dc',T[k][1]);put('.cho',T[k][2]);document.querySelectorAll('.chon button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===k))};
+document.querySelectorAll('.chon button').forEach(b=>b.onclick=()=>go(b.dataset.t));const u=navigator.userAgent;go(/Edg\//.test(u)?'edge':/coc_coc/i.test(u)?'coccoc':'chrome');document.getElementById('dt').hidden=/Windows/.test(u);
+</script></body></html>
