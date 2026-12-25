@@ -8,7 +8,7 @@ main{max-width:760px;margin:auto;padding:48px 20px 64px}h1{font-size:clamp(30px,
 .tai{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:14px 30px;border-radius:12px;margin:12px 0 8px}.tai:hover{background:#a91f1f}:focus-visible{outline:3px solid #1e88e5;outline-offset:3px}
 #dt{border-left:4px solid var(--red);background:var(--card);padding:12px 16px;margin:16px 0}
 .chon{display:flex;gap:8px;margin-bottom:16px}.chon button{font:inherit;font-weight:600;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}.chon button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
-ol{list-style:none;counter-reset:b;margin:0;padding:0}li.b{counter-increment:b;display:grid;grid-template-columns:40px 1fr;gap:12px;padding:20px 0;border-top:1px solid var(--line)}li.b::before{content:counter(b);font-size:28px;line-height:1;font-weight:700;color:var(--red)}
+ul{margin:0 0 12px;padding-left:22px}ol{list-style:none;counter-reset:b;margin:0;padding:0}li.b{counter-increment:b;display:grid;grid-template-columns:40px 1fr;gap:12px;padding:20px 0;border-top:1px solid var(--line)}li.b::before{content:counter(b);font-size:28px;line-height:1;font-weight:700;color:var(--red)}
 .hinh{background:var(--card);border-radius:12px;padding:16px;margin-top:12px;font-size:14px;overflow:hidden}.o{background:var(--mock);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.hang{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .bat{display:inline-flex;align-items:center;gap:10px;font-weight:600}.bat i{width:42px;height:24px;border-radius:12px;background:#1a73e8;position:relative}.bat i::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff}
 .nut{display:inline-block;border:2px solid var(--red);border-radius:18px;padding:5px 14px;font-weight:600}.do{background:var(--red);color:#fff}kbd{font:600 14px "Segoe UI",sans-serif;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 7px;background:var(--mock)}
@@ -17,7 +17,14 @@ details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;f
 <img src="icon.png" width="64" height="64" alt=""><h1>Lướt web đỡ phiền vì quảng cáo</h1>
 <p class="mut">Chặn quảng cáo, cửa sổ tự bật và mã theo dõi trên Chrome, Edge, Cốc Cốc. Miễn phí, tự cập nhật.</p>
 <p id="dt" hidden>Tiện ích này chỉ chạy trên máy tính Windows. Hãy mở trang này trên máy tính để tải.</p>
-<a class="tai" href="https://github.com/doquockhanh1993-hash/bo-ung-dung/releases/download/chan-quang-cao/ChanQuangCao-Setup.exe">Tải về máy</a><br><small>Windows 10 và 11, 3,7 MB</small>
+<a class="tai" href="https://github.com/doquockhanh1993-hash/bo-ung-dung/releases/download/chan-quang-cao/ChanQuangCao-Setup.exe">Tải về máy</a><br><small>Windows 10 và 11, 3,9 MB</small>
+<h2>Tình trạng YouTube</h2>
+<p class="mut">Cập nhật ngày 25/12/2026</p>
+<p>Hiện YouTube khóa video khi thấy trình chặn quảng cáo. Vì vậy tiện ích <b>không chặn quảng cáo trên YouTube</b>, để bạn vẫn xem được video.</p>
+<p>Thay vào đó, quảng cáo YouTube được tự tắt tiếng. Khi nút Bỏ qua hiện ra, bạn gõ <kbd>Enter</kbd> là qua. Các trang khác vẫn chặn bình thường.</p>
+<h2>Chặn được những gì</h2>
+<ul><li>Quảng cáo, mã theo dõi và cửa sổ tự bật trên các trang web</li><li>Biểu ngữ cá cược và tab nhà cái tự mở</li><li>Trang lừa đảo nhắm vào người Việt, theo danh sách của Chống Lừa Đảo và hostsVN</li></ul>
+<p class="mut">Bấm biểu tượng tiện ích để xem 7 ngày qua đã chặn bao nhiêu. Con số chỉ lưu trên máy bạn. Không trình chặn nào chặn được hết, nên gặp trang lạ vẫn cần cẩn thận.</p>
 <h2>Cách cài, làm một lần</h2>
 <div class="chon" role="group" aria-label="Trình duyệt đang dùng"><button data-t="chrome">Chrome</button><button data-t="edge">Edge</button><button data-t="coccoc">Cốc Cốc</button></div>
 <ol>
@@ -29,10 +36,11 @@ details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;f
 <h2>Hỏi nhanh</h2>
 <details><summary>Trang web bị lỗi sau khi cài?</summary><p>Bấm biểu tượng tiện ích, tắt <b>Chặn trên trang này</b>. Các trang khác vẫn được chặn.</p></details>
 <details><summary>Vẫn còn quảng cáo?</summary><p>Bấm biểu tượng tiện ích, bật <b>Khóa mạnh trang này</b>, hoặc bấm <b>Tự chọn thứ để ẩn</b> rồi bấm vào quảng cáo. Muốn được sửa cho mọi người thì bấm <b>Vẫn còn quảng cáo</b> rồi <b>Gửi</b>.</p></details>
-<details><summary>Cập nhật thế nào?</summary><p>Máy tự kiểm tra bản mới mỗi 4 giờ, không phải tải lại.</p></details>
+<details><summary>Trang bắt tắt trình chặn mới cho xem?</summary><p>Tiện ích sẽ hỏi bạn. Chọn <b>Tắt ở trang này</b> để xem, hoặc <b>Vẫn chặn</b>. Lần sau tiện ích nhớ lựa chọn đó.</p></details>
+<details><summary>Cập nhật thế nào?</summary><p>Máy tự kiểm tra bản mới mỗi giờ, không phải tải lại. Trang bạn từng báo mà sửa xong thì tiện ích sẽ cho bạn biết.</p></details>
 <details><summary>Có lấy thông tin của tôi không?</summary><p>Tiện ích không tự gửi gì về các trang bạn xem. Chỉ khi bạn bấm <b>Vẫn còn quảng cáo</b> rồi <b>Gửi</b> thì tên trang, tên miền và vị trí của quảng cáo mới được gửi. Bạn xem trước nội dung, nội dung được mã hóa rồi chuyển qua dịch vụ ntfy.sh.</p></details>
 <details><summary>Gỡ ra thế nào?</summary><p>Gỡ <b>Chặn Quảng Cáo</b> trong Cài đặt, mục Ứng dụng. Sau đó bấm <b>Xóa</b> ở trang tiện ích của trình duyệt.</p></details>
-<p style="margin-top:40px"><small>Danh sách chặn từ EasyList, EasyPrivacy, ABPVN, AdGuard, hostsVN và malware-filter. Giấy phép nằm trong file GIAY-PHEP.txt đi kèm.</small></p>
+<p style="margin-top:40px"><small>Danh sách chặn từ EasyList, EasyPrivacy, ABPVN, AdGuard, hostsVN, Chống Lừa Đảo và malware-filter. Giấy phép nằm trong file GIAY-PHEP.txt đi kèm.</small></p>
 </main><script>
 const T={chrome:['Chrome','chrome://extensions','Công tắc ở góc trên bên phải.'],edge:['Edge','edge://extensions','Công tắc ở cột bên trái, không thấy thì bấm nút ☰.'],coccoc:['Cốc Cốc','coccoc://extensions','Công tắc ở góc trên bên phải.']},put=(c,t)=>document.querySelectorAll(c).forEach(e=>e.textContent=t);
 const go=k=>{put('.ten',T[k][0]);put('.dc',T[k][1]);put('.cho',T[k][2]);document.querySelectorAll('.chon button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===k))};
